@@ -16,16 +16,14 @@ In your iOS device, open Home App and follow normal steps to add a new accessory
 
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Motion-Sensor-Elgato-Eve/raw/master/images/homekid_motion.png" width="350"/> </br></br>
 
-# NOT the final code, its just for testing!
-
 <br/><br/>
-Default  HomeKit code is `111-11-111`. 
+Default  HomeKit code is `118-03-193`.
 <br/>
 <br/>
 Also You can scan this HomeKit QR code:
 
 <br/>
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/weather_qrcodef.png" width="250"> <br/>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Motion-Sensor-Elgato-Eve/raw/master/images/motion_qrcode.png" width="250"> <br/>
 
 <br/>
 
