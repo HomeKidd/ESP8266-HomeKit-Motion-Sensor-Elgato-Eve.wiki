@@ -13,14 +13,8 @@
 * Motion Sensor data pin using `GPIO12` _(D6 on Wemos D1)_
 
 
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Motion-Sensor-Elgato-Eve/raw/master/images/schematic_fritzing.png" width="650"> </br></br>
 </a> </br></br>
-
-### Schematic
-
-**cccc:**
-
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/schematicf.png" width="650"> </br></br>
-
 
 ------
 
