@@ -15,8 +15,9 @@ ESP8266 based  HomeKit Motion Sensor that works the same as Elgato Eve Motion
 * Reset button 
 * ~~Data history~~ (not working, not reliable enough)
 
-<br/>
-For **Usage** please read the [Build Instructions](https://github.com/HomeKidd/ESP8266-HomeKit-Motion-Sensor-Elgato-Eve/wiki/Build-Instructions) Wiki page!<br/><br/>
+
+For **Usage** please read the [Build Instructions](https://github.com/HomeKidd/ESP8266-HomeKit-Motion-Sensor-Elgato-Eve/wiki/Build-Instructions) Wiki page! <br/><br/>
+
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/homekid_mockup_2g.jpg" class="center" width="650"/>
 
 <br/>
