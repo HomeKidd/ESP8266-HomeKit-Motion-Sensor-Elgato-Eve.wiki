@@ -14,7 +14,7 @@ _**Note:** If the given password is wrong, you can Reset the Wi-fi settings by h
 <br/>
 In your iOS device, open Home App and follow normal steps to add a new accessory.<br/> Pairing setup takes about 30 seconds.<br/>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/Image.PNG" width="700"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Motion-Sensor-Elgato-Eve/raw/master/images/homekid_motion.png" width="350"/> </br></br>
 
 # NOT the final code, its just for testing!
 
