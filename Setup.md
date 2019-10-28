@@ -41,7 +41,7 @@ The original Eve Motion's sensitivity can be set from the Eve app in three level
 
 For more settings please download [Elgato EVE app](https://itunes.apple.com/app/elgato-eve/id917695792)!</br>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/ElgatoEveDegreeg.PNG" width="350"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Motion-Sensor-Elgato-Eve/raw/master/images/homekid_motion.png" width="450"/> </br></br>
 
 # Reset
 
