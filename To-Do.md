@@ -1,9 +1,9 @@
 # To Do List
 
 * Data history
-* Add OTA support for Over-The-Air updates!
 * **Hardware solution** for `Sensitivity` characteristic
 * Custom PCB for 3D printable case
+* ~~Add OTA support for Over-The-Air updates!~~
 * ~~Add `Duration` characteristic~~
 * ~~Add `Sensitivity` characteristic~~
 
