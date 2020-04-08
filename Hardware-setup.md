@@ -9,6 +9,7 @@
 [Tactile button](http://s.click.aliexpress.com/e/DnJQfIaG)<br/>
 [Jumper cables](http://s.click.aliexpress.com/e/bL5BmYl2)<br/><br/>
 [HC-SR501](http://s.click.aliexpress.com/e/kmJ24Zkc)<br/>
+[SR602](https://s.click.aliexpress.com/e/_dZKlqJo)<br/>
 
 ### Connections 
 
