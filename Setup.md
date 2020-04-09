@@ -34,12 +34,21 @@ _**Note:** If pairing fails, you can unpower your device, repower it, and start 
 The sensor works the same as an original [Elgato EVE Motion](https://www.evehome.com/en/eve-motion).</br>
 Duration can be set from 5 seconds to 15 hours (!!!) within the Eve app. When motion detected, the sensor will indicate "Motion Detected" until the set Duration value!
 
-# Sensitivity
+# Sensitivity 
 The original Eve Motion's sensitivity can be set from the Eve app in three levels: Low, Medium, High. This is not just a software function, also hardware! **It doesn't work at the moment because hardware issues!**
+
+# LED on Motion, Only in Dark
+The sensor works the same as an original [Elgato EVE Motion](https://www.evehome.com/en/eve-motion).</br>
+LED on Motion can be turned on/off within the Eve app. When motion detected, the built-in LED will turn on until HomeKit displays "Motion Detected", when theres no motion, it will turn off!
+
+Turn on Only in Dark setting will only trigger the motion sensor when it is in dark environment! This feature is perfect for night automations, eg.: turning on lights only at night! Also keep in mind that Only in Dark setting require hardware modifications _(LDR sensor)_ and its currently **not** implemented yet!
+
+**Currently these features are not 100% ready, because i'm struggling with HomeKit Data type and Eve protocol!**
+
 
 For more settings please download [Elgato EVE app](https://itunes.apple.com/app/elgato-eve/id917695792)!</br>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Motion-Sensor-Elgato-Eve/raw/master/images/homekid_duration.png" width="350"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Motion-Sensor-Elgato-Eve/raw/master/images/homekid_motion_settings.PNG" width="650"/> </br></br>
 
 # Reset
 
